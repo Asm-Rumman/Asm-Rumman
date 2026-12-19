@@ -1,6 +1,6 @@
 # Hi, I'm Abu Sayed Md. Rumman 👋
 
-**CSE graduate (B.Sc.) | Python · Django · Java · Web & Automation**
+**CSE graduate | Python · Django · Java · Web & Automation**
 📍 Dhaka, Bangladesh
 
 ## About me
