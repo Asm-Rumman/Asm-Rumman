@@ -4,7 +4,7 @@
 📍 Dhaka, Bangladesh
 
 ## About me
-I'm a Computer Science & Engineering graduate who enjoys building practical web tools and automation workflows. I'm strengthening my fundamentals in data structures and algorithms with Java, and I build web projects with Python, Django and modern front-end tools.
+I'm a Computer Science & Engineering graduate who enjoys building practical web tools and automation workflows. I'm building my fundamentals in Java and problem solving, and I create web projects with Python, Django and modern front-end tools.
 
 ## Tech stack
 - **Languages:** Python, Java, C++, JavaScript, HTML, CSS
@@ -12,9 +12,9 @@ I'm a Computer Science & Engineering graduate who enjoys building practical web 
 - **Environment:** Ubuntu (Linux) on VirtualBox, Windows
 
 ## What I'm working on
-- Data structures in Java: linked lists, arrays and object-oriented programming exercises
+- Java fundamentals: arrays, loops, characters and object-oriented programming
 - Web projects and automation with Python, Django and Google Apps Script
-- My personal portfolio: `asmrumman-portfolio`
+- My personal portfolio website: `asmrumman-portfolio`
 
 ## Connect
 - LinkedIn: https://www.linkedin.com/in/asmrumman
